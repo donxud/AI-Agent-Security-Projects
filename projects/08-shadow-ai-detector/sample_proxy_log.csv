@@ -1,0 +1,9 @@
+timestamp,src_host,user,dest
+2026-12-01T09:00:01Z,fin-laptop-07,jlee,api.openai.com
+2026-12-01T09:00:05Z,fin-laptop-07,jlee,api.openai.com
+2026-12-01T09:10:00Z,dev-ws-02,mkhan,api.anthropic.com
+2026-12-01T09:12:00Z,app-srv-01,svc-app,myresource.openai.azure.com
+2026-12-01T09:20:00Z,lab-gpu-01,rsingh,10.20.0.15:11434
+2026-12-01T09:21:00Z,mkt-laptop-03,akim,openrouter.ai
+2026-12-01T09:22:00Z,mkt-laptop-03,akim,www.example.org
+2026-12-01T09:30:00Z,hr-laptop-01,tng,bedrock-runtime.us-east-1.amazonaws.com

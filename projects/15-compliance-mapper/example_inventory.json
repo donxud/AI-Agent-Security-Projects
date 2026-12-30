@@ -1,0 +1,15 @@
+{
+  "system": "Support assistant (fictional)",
+  "eu_market": true,
+  "interacts_with_people": true,
+  "eu_risk_class": "limited",
+  "controls": [
+    {"id": "injection_firewall", "status": "implemented", "evidence": "projects/01 test report"},
+    {"id": "red_team", "status": "implemented", "evidence": "projects/02 report 2026-12-20"},
+    {"id": "mcp_proxy", "status": "implemented", "evidence": "projects/03 policy.json"},
+    {"id": "audit_log", "status": "implemented", "evidence": "projects/10 verify() output"},
+    {"id": "approval_gate", "status": "planned"},
+    {"id": "ai_disclosure", "status": "implemented", "evidence": "chat banner screenshot"},
+    {"id": "threat_model", "status": "implemented", "evidence": "docs/threat-model.md"}
+  ]
+}
